@@ -1,0 +1,6 @@
+{
+  "name": "DukaanSetu",
+  "description": "Local shop discovery PWA for Sangrur, Punjab — check live opening status, explore local offers, and contact shopkeepers directly before visiting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
